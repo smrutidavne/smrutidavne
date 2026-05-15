@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**smrutidavne/smrutidavne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!--# Hi, I'm Uk 👋
 
-Here are some ideas to get you started:
+🎓 Student interested in Android and Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Skills:
+- Java
+- HTML
+- CSS
+- sql 
+-python
+- MongoDB
+
+📚 Currently Learning:
+-DSA
+- DATA ANALYTICS
+
+projects:
+AI-Based Website Security Vulnerability Detection system.
